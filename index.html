@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India money formulas: EMI, SIP, PPF, FD and gratuity worked out by hand</title>
+<meta name="description" content="The formulas behind common Indian money calculations (EMI, SIP, FD, PPF, gratuity, GST) with one worked example each.">
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#222}code{background:#f3f3f3;padding:2px 5px;border-radius:4px}h2{margin-top:2rem}</style>
+</head>
+<body>
+<h1>India money formulas, worked out by hand</h1>
+<p>These are the formulas banks and payroll teams use for everyday money questions in India. Each one has a worked example so you can check a number from your bank or HR before you trust it.</p>
+
+<h2>Loan EMI</h2>
+<p><code>EMI = P × r × (1 + r)^n ÷ ((1 + r)^n − 1)</code>, where P is the loan amount, r is the yearly rate ÷ 12 ÷ 100, and n is the number of months.</p>
+<p>Example: ₹10,00,000 at 9% for 20 years. r = 0.0075, n = 240, so the EMI is about ₹8,997. Over the full term you repay about ₹21.6 lakh, so interest is more than the loan itself. Try other amounts with the <a href="https://creegaint.com/tools/emi-calculator/">EMI calculator</a>.</p>
+
+<h2>SIP future value</h2>
+<p><code>FV = P × ((1 + i)^n − 1) ÷ i × (1 + i)</code>, where P is the monthly amount, i is the expected yearly return ÷ 12 ÷ 100, and n is the number of months.</p>
+<p>Example: ₹5,000 a month for 15 years at 12% a year comes to roughly ₹25.2 lakh, on ₹9 lakh invested. Returns are never guaranteed, so treat this as a range, not a promise. The <a href="https://creegaint.com/tools/sip-calculator/">SIP calculator</a> shows the year-by-year split.</p>
+
+<h2>Fixed deposit (quarterly compounding)</h2>
+<p><code>A = P × (1 + r/400)^(4 × t)</code>, where r is the yearly rate in percent and t is the number of years.</p>
+<p>Example: ₹2,00,000 at 7% for 3 years grows to about ₹2,46,288. Interest is taxed at your slab rate, so the take-home figure is lower. See the <a href="https://creegaint.com/tools/fd-calculator/">FD calculator</a>.</p>
+
+<h2>PPF</h2>
+<p>PPF compounds once a year on the lowest balance between the 5th and the end of each month, so deposit before the 5th. At 7.1%, ₹1,50,000 a year for 15 years comes to about ₹40.7 lakh, all tax-free. Rates change every quarter. Check yours with the <a href="https://creegaint.com/tools/ppf-calculator/">PPF calculator</a>.</p>
+
+<h2>Gratuity</h2>
+<p><code>Gratuity = 15 × (basic + DA) × years ÷ 26</code>. A part year over six months counts as a full year.</p>
+<p>Example: basic + DA of ₹40,000 and 8 years 7 months of service counts as 9 years, which gives ₹2,07,692. Use the <a href="https://creegaint.com/tools/gratuity-calculator/">gratuity calculator</a> for other cases.</p>
+
+<h2>GST added to or removed from a price</h2>
+<p>Adding GST: <code>price × (1 + rate/100)</code>. Removing it from an inclusive price: <code>price ÷ (1 + rate/100)</code>.</p>
+<p>Example: ₹1,180 including 18% GST is ₹1,000 before tax and ₹180 of GST. The <a href="https://creegaint.com/tools/gst-calculator/">GST calculator</a> does both directions.</p>
+
+<p style="margin-top:2.5rem">All the calculators linked here are part of <a href="https://creegaint.com/tools/">Creegaint Free Tools</a>, which runs in the browser with no sign-up.</p>
+</body>
+</html>
